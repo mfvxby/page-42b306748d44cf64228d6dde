@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "61c8685fae6490959cbd9c92",
+  "owner": "mfvxby",
+  "repo": "page-42b306748d44cf64228d6dde",
+  "title": "落英",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "42b306748d44cf64228d6dde",
+      "a": "落英",
+      "b": "2027最新官网",
+      "entity": "落英",
+      "brand": "落英",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "dbb104bd4e4c0c22fa56a7426be83d65db6134af92a80cceb7c900c65f1a4c3e",
+      "content": {
+        "primary_entity": "落英",
+        "keyword1": "落英",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，参照其文档导入订阅信息。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "从基础版到团队版，结合设备数和月流量选择，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "按需选套餐，顺畅用落英",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档订阅。基础版每月 100GB 流量、3 台设备在线，适合轻度跨区浏览；旗舰版每月 300GB 流量、5 台设备在线，含全节点原生流媒体解锁与 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、20 台设备在线，配备 VIP 专属高带宽节点与专属客户经理服务。年付价格为基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可按设备数量与月流量需求选择。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期提供实用信息。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "按在线设备数挑选：基础版 3 台、旗舰版 5 台、团队版 20 台。",
+          "AI_FEATURE_TEXT_2": "按月流量匹配：100GB、300GB、1000GB 三档，依使用强度选择。",
+          "AI_FEATURE_TEXT_3": "订阅周期可选月付或年付，年付按下表价格结算更清晰。",
+          "AI_FEATURE_TITLE_1": "设备数量先行",
+          "AI_FEATURE_TITLE_2": "流量档位匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "三步完成服务选择、适配核对与订阅配置。",
+          "AI_GUIDE_TITLE": "使用路径",
+          "AI_HERO_INTRO": "落英提供基础版、旗舰版和团队版订阅，覆盖不同设备数量与月流量需求。按设备数、月流量与周期选择套餐后，参照对应客户端文档配置订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "三档订阅匹配不同设备数量",
+          "AI_HIGHLIGHT_2": "月流量从 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "月付年付灵活切换",
+          "AI_PLANS_INTRO": "三档套餐在设备数量、月流量与权益上逐步提升，可按需对比。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先按设备在线数量和月流量确定基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "核对所用设备的系统与客户端，确认适配要求与订阅格式。",
+          "AI_STEP_TEXT_3": "参照客户端文档导入订阅信息，即可在对应设备上使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "落英三档套餐，按需选择",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。可按设备数和流量需求选择。",
+          "AI_FAQ_ANSWER_2": "可以。Windows、macOS、iOS、Android 与路由器均有对应客户端，按文档导入订阅即可，具体兼容情况以客户端文档为准。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。长期使用可选年付节省支出。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟和流媒体有要求的用户；团队版提供 VIP 高带宽节点。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由与专属客户经理，适合小型团队或多人共享场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "落英支持哪些客户端？",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版适合什么场景？",
+          "AI_FAQ_QUESTION_5": "团队版最多支持多少台设备同时使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "naiyouv2ray.com",
+    "host": "naiyouv2ray.com"
+  },
+  "file_hashes": {
+    "index.html": "2f268bacc319e575d17043d46bc86a202b96581c27a0386d62eea02856c9f5dd",
+    "sitemap.xml": "908565dabc39f2adcc688400d644703123d0c74015f7e109d2f5844912f444ad",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4a64ae4e8d82b9366f5401b356746204ec6e31b615b1c001d5ed80816b9acd00",
+    "robots.txt": "410ff0e5851bafd364c3ae750aa980092b83783a720bdc78c1dac81eeb2503d4",
+    "71fdbe472411ad2c433425325f7559e6.txt": "b680a5401720bc4714762a40c7d9e35f279469275fc79cf9adfcd95a728fe81a"
+  },
+  "revision": "3b5c40c7558c6331d667237573a3a46a61fa005b9f53df188a5f1912b0d1f26a"
+}
